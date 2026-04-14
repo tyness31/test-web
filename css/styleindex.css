@@ -1,0 +1,50 @@
+/* styleindex.css */
+.mth1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Đẩy logo sang trái, user sang phải */
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.mth2 {
+    width: 75%;
+    height: 150px;
+}
+
+.border {
+    height: 80px;
+}
+
+.margin {
+    color: #ff6200; /* Màu cam FPT */
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.footer {
+    text-align: center; /* Sửa từ 'none' thành 'center' */
+    background-color: #19e144;
+    color: #ffffff; /* Sửa màu chữ từ trong suốt thành trắng */
+    padding: 20px; /* Giảm padding cho cân đối hơn */
+    font-size: medium;
+    margin-top: 30px;
+}
+
+.table-bordered, .table-bordered > tbody > tr > td, .table-bordered > thead > tr > th {
+    border: 1px solid #000000 !important;
+}
+
+/* Class hỗ trợ ảnh store */
+.store-item {
+    margin-bottom: 20px;
+}
+
+.store-item img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+    padding: 5px;
+}

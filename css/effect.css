@@ -1,0 +1,91 @@
+:root {
+    --transition-speed: 0.6s;
+}
+.overlay-panel {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 40px;
+    text-align: center;
+    top: 0;
+    right: 0; /* THÊM DÒNG NÀY để đẩy nó sang bên phải */
+    height: 100%;
+    width: 50%;
+    background: #ff6200; /* Đảm bảo có màu nền cam */
+    z-index: 2; /* Để nó luôn nằm trên cùng */
+    transform: translateX(0);
+    transition: transform var(--transition-speed) ease-in-out;
+}
+/* --- PHẦN SỬA LẠI TRONG effect.css --- */
+
+.main-content {
+    max-width: 1000px; /* Giới hạn độ rộng để không bị "quá rộng" trên màn hình máy tính */
+    margin: 0 auto;    /* Căn giữa toàn bộ khối nội dung */
+    padding: 0 15px;
+}
+
+.container {
+    width: 100%;
+    display: block; /* Đổi từ flex sang block để ảnh tự căn giữa bằng margin auto */
+}
+
+img {
+    display: block;
+    margin: 0 auto;   /* Căn giữa ảnh */
+    max-width: 60%;  /* Đảm bảo ảnh không tràn khung */
+    height: auto;
+}
+
+/* QUAN TRỌNG: Sửa lại đoạn này để không bị ép vào giữa */
+button {
+    display: inline-block; /* Đổi từ block sang inline-block */
+    margin: 0;             /* Xóa margin auto để .text-right có tác dụng */
+}
+.nut-bam + .nut-bam {
+    margin-left: 10px; 
+}
+.text-right {
+    display: flex;
+    justify-content: flex-end; /* Đẩy nút Login sát lề phải của khung 1000px */
+    width: 100%;
+    margin-top: 15px;
+}
+.line-shadow-full {
+    width: 100vw;           /* Chiếm 100% chiều rộng màn hình */
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;    /* Các dòng này đảm bảo nó tràn lề nếu lỡ nằm trong khung */
+    
+    height: 1px;
+    background-color: #ddd;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Đổ bóng */
+    border: none;
+}
+.line-shadow {
+    height: 1px;
+    background-color: #ddd;
+    margin: 20px 0;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    border: none;
+    width: 100%;
+}
+
+.nut-bam {
+    border: 1px solid #ccc;
+    background: white;
+    color: black;
+    padding: 10px 24px;
+    cursor: pointer;
+    transition: background 0.5s;
+}
+
+.nut-bam:hover {
+    background: gray;
+    color: white;
+}
